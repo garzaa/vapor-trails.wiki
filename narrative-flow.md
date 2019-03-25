@@ -14,3 +14,12 @@
 - go on quest for metro pass
     - [ ] kill someone?
     - [ ] get money?
+- reach weather station 7
+- fight a boss?
+- get double-jump
+- talk to Steven AGAIN
+- back to Deep Town to learn the truth about Lauren's locked room
+- reach vapor city
+- explore museums, etc
+- get ability to get into Paradise Labs
+- fight through Paradise Labs
