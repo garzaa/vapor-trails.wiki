@@ -1,0 +1,16 @@
+- tutorial
+- beat Gray
+- sent to the deeps
+- meet Steven
+- arrive in Deep town
+- talk to NPCs, specifically Lauren
+- beat Lady of the Lake
+- get gun eyes fixed
+- hit lever to open service elevator
+- get through maintenance shafts
+- reach the Night Market
+- talk to Steven again, gain distrust
+- talk to Flynn about metro pass
+- go on quest for metro pass
+    - [ ] kill someone?
+    - [ ] get money?
