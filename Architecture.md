@@ -4,5 +4,5 @@ pages to write:
 - [ ] activator framework
   - [ ] game flags
   - [ ] items
-- [ ] enemy state machine AI graphs/state machine behaviours
+- [x] enemy state machine AI graphs/state machine behaviours
 - [ ] persistent items
