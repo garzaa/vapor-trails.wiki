@@ -23,3 +23,7 @@
 - explore museums, etc
 - get ability to get into Paradise Labs
 - fight through Paradise Labs
+- unlock the SOUL upgrade once you're strong enough
+- shoot down Andromeda (or disable her or something)
+- fly up and deal with her somehow
+- descend in a literal blaze of glory
