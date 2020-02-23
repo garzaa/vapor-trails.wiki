@@ -1,5 +1,5 @@
 pages to write:
-- [ ] art/animation pipeline
+- [x] art/animation pipeline
 - [ ] tilemap basics
 - [ ] activator framework
   - [ ] game flags
