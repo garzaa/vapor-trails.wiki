@@ -21,4 +21,4 @@ Use these to link Activatables, since it sucks to do it manually in the scene.
 - [ ] how much should each node know, versus how much should the graph know (answer is always top-level should know more)
 
 ## Naming
-- the graph itself should be named something not Scene Graph, Activatable Graph maybe? behaviorgraph? ~assetgraph?~
+- the graph itself should be named something not Scene Graph, Activatable Graph maybe? behaviorgraph? ~assetgraph?~ Action Graph is nice and generic
