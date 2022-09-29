@@ -1,10 +1,10 @@
 this is a design doc for ME.
 
-# Save
+## Save
 - dict of objects
 
 AND THAT IS IT. make everything else a persistent object. even the game flags
 
-# Persistent Object
+## Persistent Object
 1. use the same as GetProperty<T> but try with a cast conversion
 2. then catch any error and use `typeof(T).Equals(key.GetType())`
