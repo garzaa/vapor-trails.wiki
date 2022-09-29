@@ -1,6 +1,7 @@
 this is a design doc for ME.
 
 ## Save
+- serializable class
 - dict of objects
 
 AND THAT IS IT. make everything else a persistent object. even the game flags
